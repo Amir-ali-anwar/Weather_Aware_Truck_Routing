@@ -1,0 +1,58 @@
+# ---- Secrets (never commit real keys; .env.example with placeholders IS committed) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Django ----
+db.sqlite3
+staticfiles/
+media/
+
+# ---- Node / Vite ----
+node_modules/
+dist/
+.vite/
+coverage/
+*.local
+
+# ---- Playwright ----
+playwright-report/
+test-results/
+blob-report/
+
+# ---- Logs ----
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# ---- Claude Code local settings ----
+.claude/settings.local.json
+
+# ---- Assessment brief (company document; requirements captured in docs/PROJECT_REQUIREMENTS.md) — T3.01 G-1 ----
+fs-assessment-spotter.pdf
+
+# TypeScript incremental build info
+*.tsbuildinfo
